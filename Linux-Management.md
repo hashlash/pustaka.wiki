@@ -1,0 +1,15 @@
+## User & Group
+
+`useradd` and `groupadd`
+
+Add home dir for an existing user using [`mkhomedir_helpepr`](https://man7.org/linux/man-pages/man8/mkhomedir_helper.8.html).
+
+Two types of user and group:
+- regular user/group
+- system user/group
+
+### Debian
+
+`adduser` and `addgroup` as wrapper [[manpage](https://manpages.debian.org/testing/adduser/adduser.8.en.html)].
+
+The UID and GID range are defined in the [Debian Policy](https://www.debian.org/doc/debian-policy/ch-opersys.html#uid-and-gid-classes) (also the term "dynamically allocated").
