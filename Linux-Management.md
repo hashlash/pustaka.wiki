@@ -1,6 +1,6 @@
 ## User & Group
 
-`useradd` and `groupadd`
+[`useradd`](https://www.man7.org/linux/man-pages/man8/useradd.8.html) and [`groupadd`](https://www.man7.org/linux/man-pages/man8/groupadd.8.html).
 
 Add home dir for an existing user using [`mkhomedir_helpepr`](https://man7.org/linux/man-pages/man8/mkhomedir_helper.8.html).
 
