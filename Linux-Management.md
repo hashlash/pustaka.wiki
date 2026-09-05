@@ -21,4 +21,9 @@ List of predefined user and group [[manual](https://www.debian.org/doc/manuals/s
 Creating user & group for software daemon [[manual](https://www.debian.org/doc/manuals/securing-debian-manual/bpp-lower-privs.en.html)].
 
 Examples of system user and group creation:
+- https://github.com/redis/redis-debian/blob/e3a07c52d6f7004cae203f6e11e27f337870f019/debian/redis-tools.postinst#L23-L33
+- https://salsa.debian.org/lamby/pkg-redis/-/blob/d17ecf535976cfadcae7c30620c82c4f70f2da2a/debian/redis-tools.postinst#L23-32
 - https://github.com/grafana/grafana/blob/c6fad8695a96577eb466d425e6ac4a759ca30f47/packaging/deb/control/postinst#L25-L32
+- https://github.com/grafana/alloy/blob/0dffb9f2829cf6ee5e527568e22a5ba82cb5dd5f/packaging/deb/control/postinst#L14-L19
+- https://github.com/drakkan/sftpgo/blob/c737df6cd42ef375bf51a2d0a04ea2b1ab9f8842/pkgs/debian/postinst#L6-L17
+- https://github.com/ntop/ntopng/blob/5f11cfb185ef95c1e55362f39cdb81d5ba992b25/packages/ubuntu/debian.ntopng/postinst.in#L54-L61
