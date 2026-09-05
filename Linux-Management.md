@@ -19,3 +19,6 @@ The UID and GID range are defined in the [Debian Policy](https://www.debian.org/
 List of predefined user and group [[manual](https://www.debian.org/doc/manuals/securing-debian-manual/ch12.en.html#idm4686)].
 
 Creating user & group for software daemon [[manual](https://www.debian.org/doc/manuals/securing-debian-manual/bpp-lower-privs.en.html)].
+
+Examples of system user and group creation:
+- https://github.com/grafana/grafana/blob/c6fad8695a96577eb466d425e6ac4a759ca30f47/packaging/deb/control/postinst#L25-L32
