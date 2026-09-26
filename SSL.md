@@ -1,0 +1,6 @@
+## Rogue Certificate
+
+SSL works by depending on chain of trust. What if some part of the chain is compromised?
+
+TODO: HPKP vs CT
+
