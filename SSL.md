@@ -4,3 +4,5 @@ SSL works by depending on chain of trust. What if some part of the chain is comp
 
 TODO: HPKP vs CT
 
+HPKP is obsolete (see detail on wikipedia)
+
