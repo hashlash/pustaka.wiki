@@ -1,6 +1,6 @@
 ## Rogue Certificate
 
-SSL works by depending on chain of trust. What if some part of the chain is compromised?
+SSL works by depending on chain of trust. What if some part of the chain is compromised? [[stackexchange](https://security.stackexchange.com/questions/207503/how-can-we-trust-a-ca)]
 
 TODO: HPKP vs CT
 
