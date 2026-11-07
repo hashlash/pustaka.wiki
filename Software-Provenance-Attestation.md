@@ -20,3 +20,4 @@ gpg --output install.sh --decrypt install.sh.sig
 
 All of those files are also hosted on GitHub release, which also provide the GitHub's artifact attestation (example: https://github.com/jdx/mise/attestations/62090245).
 
+NOTE: mise downlaod the asset from mise.jdx.dev by default. It should be fine since the checksum is based on the one hosted on github, but for now will prefer using the `MISE_INSTALL_FROM_GITHUB` option.
